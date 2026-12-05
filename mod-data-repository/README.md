@@ -30,5 +30,7 @@ After a pull request is merged, GitHub Actions regenerates the index below.
 <!-- BEGIN GENERATED INDEX -->
 | Mod | Provider ID |
 |---|---|
+| [Food & Potions Overhaul](food-and-potions-overhaul.md) | `misterflames.potions-and-food-overhaul` |
 | [HUD and Map Improvements](hud-and-map-improvements.md) | `gregory1985.hudandmapimprovements` |
+| [Regen Mana And Health](regen-mana-and-health.md) | `misterflames.regen-mana` |
 <!-- END GENERATED INDEX -->
