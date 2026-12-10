@@ -6,6 +6,7 @@ Insta Mine publishes its active mining settings through [Gothic Inter-Mod Protoc
 
 ### Source
 
+- [NexusMods](https://www.nexusmods.com/gothic1remake/mods/751)
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852866416)
 
 ### Changelog
