@@ -33,5 +33,6 @@ After a pull request is merged, GitHub Actions regenerates the index below.
 | [Food & Potions Overhaul](food-and-potions-overhaul.md) | `misterflames.potions-and-food-overhaul` |
 | [HUD and Map Improvements](hud-and-map-improvements.md) | `gregory1985.hudandmapimprovements` |
 | [Insta Mine](insta-mine.md) | `gregory1985.insta-mine` |
+| [No Intros & Auto Resume](no-intros-and-auto-resume.md) | `gregory1985.no-intros-and-auto-resume` |
 | [Regen Mana And Health](regen-mana-and-health.md) | `misterflames.regen-mana` |
 <!-- END GENERATED INDEX -->
