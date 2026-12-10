@@ -11,12 +11,11 @@ Insta Mine publishes its active mining settings through [Gothic Inter-Mod Protoc
 
 ### Changelog
 
-- [`1.1.0-16`](#im-1-1-0-16) - Initial GIMP contract.
-- [`1.1.0-18`](#im-1-1-0-16) - Native settings changes now drive value updates and notifications.
+- [`1.1.0-18`](#im-1-1-0-18) - Initial GIMP contract with event-driven settings updates and notifications.
 
-<a name="im-1-1-0-16"></a>
+<a name="im-1-1-0-18"></a>
 
-## Moddataversion 1.0.0 [Mod Version 1.1.0-16 to LATEST]
+## Moddataversion 1.0.0 [Mod Version 1.1.0-18 to LATEST]
 
 ### Provider identification
 
