@@ -7,14 +7,15 @@ No Intros & Auto Resume exposes its saved settings and this launch's input bypas
 ### Source
 
 - [Nexus Mods](https://www.nexusmods.com/gothic1remake/mods/690)
+- [Steam Workshop]([https://www.nexusmods.com/gothic1remake/mods/690](https://steamcommunity.com/sharedfiles/filedetails/?id=3854135784))
 
 ### Changelog
 
-- [`3.0.0-45`](#niar-3-0-0-45) · First build using the hyphenated provider ID documented here.
+- [`3.0.0-49`](#niar-3-0-0-49) · First build using the hyphenated provider ID documented here.
 
-<a name="niar-3-0-0-45"></a>
+<a name="niar-3-0-0-49"></a>
 
-## Moddataversion 1.0.0 [Mod Version 3.0.0-45 to LATEST]
+## Moddataversion 1.0.0 [Mod Version 3.0.0-49 to LATEST]
 
 ### Provider identification
 
