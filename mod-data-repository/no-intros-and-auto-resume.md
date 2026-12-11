@@ -7,7 +7,7 @@ No Intros & Auto Resume exposes its saved settings and this launch's input bypas
 ### Source
 
 - [Nexus Mods](https://www.nexusmods.com/gothic1remake/mods/690)
-- [Steam Workshop]([https://www.nexusmods.com/gothic1remake/mods/690](https://steamcommunity.com/sharedfiles/filedetails/?id=3854135784))
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854135784)
 
 ### Changelog
 
