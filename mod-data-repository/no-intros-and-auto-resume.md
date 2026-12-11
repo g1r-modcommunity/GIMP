@@ -1,8 +1,8 @@
-# No Intros & Auto Resume
+# No Intros And Auto Resume
 
 ## Introduction
 
-No Intros & Auto Resume exposes its saved settings and this launch's input bypass to GIMP consumers.
+No Intros And Auto Resume exposes its saved settings and this launch's input bypass to GIMP consumers.
 
 ### Source
 
